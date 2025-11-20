@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!-- Declaração do XML e codificação UTF-8 -->
+
+<?import javafx.scene.control.*?> 
+<!-- Importa todos os controles do JavaFX, como TableView, Button, TableColumn -->
+<?import javafx.scene.layout.*?> 
+<!-- Importa layouts do JavaFX, como VBox, HBox, AnchorPane -->
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controller.UsuarioController" prefWidth="700" prefHeight="500">
+    <!-- AnchorPane é o layout principal da aba Usuários -->
+    <!-- fx:controller indica o controller associado a este FXML -->
+    <!-- prefWidth e prefHeight definem o tamanho da janela -->
+
+    <children>
+        <VBox spacing="10" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.bottomAnchor="10">
+            <!-- VBox organiza os elementos verticalmente com espaçamento de 10px -->
+            <!-- Anchors fixam a VBox dentro do AnchorPane com 10px de cada lado -->
+
+            <TableView fx:id="tabelaUsuarios" prefHeight="400">
+                <!-- Tabela que exibe os usuários cadastrados -->
+                <!-- fx:id vincula a tabela ao controller -->
+                <!-- prefHeight define a altura da tabela -->
+
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="50"/> 
+                    <!-- Coluna ID, largura 50px -->
+                    <TableColumn fx:id="colNome" text="Nome" prefWidth="200"/> 
+                    <!-- Coluna Nome, largura 200px -->
+                    <TableColumn fx:id="colEmail" text="Email" prefWidth="250"/> 
+                    <!-- Coluna Email, largura 250px -->
+                </columns>
+            </TableView>
+
+            <HBox spacing="10"> 
+                <!-- HBox organiza os botões horizontalmente com espaçamento de 10px -->
+                <Button text="Adicionar" onAction="#adicionarUsuario"/> 
+                <!-- Botão que chama o método adicionarUsuario() no controller -->
+                <Button text="Editar" onAction="#editarUsuario"/> 
+                <!-- Botão que chama o método editarUsuario() no controller -->
+                <Button text="Excluir" onAction="#excluirUsuario"/> 
+                <!-- Botão que chama o método excluirUsuario() no controller -->
+            </HBox>
+        </VBox>
+    </children>
+</AnchorPane>

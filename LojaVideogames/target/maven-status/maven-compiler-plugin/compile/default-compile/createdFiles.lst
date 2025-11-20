@@ -1,0 +1,10 @@
+app\model\Usuario.class
+app\controller\UsuarioController.class
+app\controller\JogoFormController.class
+app\Main.class
+app\model\Jogo.class
+app\util\DBUtil.class
+app\controller\UsuarioFormController.class
+app\dao\JogoDAO.class
+app\dao\UsuarioDAO.class
+app\controller\JogoController.class

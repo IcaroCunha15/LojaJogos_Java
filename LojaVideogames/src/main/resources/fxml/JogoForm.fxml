@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<!-- Declaração do XML e codificação UTF-8 -->
+
+<?import javafx.scene.control.*?> 
+<!-- Importa todos os controles do JavaFX, como Button, Label, TextField -->
+<?import javafx.scene.layout.*?> 
+<!-- Importa layouts do JavaFX, como VBox, HBox, AnchorPane -->
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="app.controller.JogoFormController" prefWidth="300" prefHeight="200">
+    <!-- AnchorPane é o layout principal do formulário -->
+    <!-- fx:controller indica o controller associado a este FXML -->
+    <!-- prefWidth e prefHeight definem a largura e altura da janela -->
+
+    <children>
+        <VBox spacing="10" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="10" AnchorPane.rightAnchor="10" AnchorPane.bottomAnchor="10">
+            <!-- VBox organiza os elementos verticalmente com espaçamento de 10px -->
+            <!-- Anchors fixam a VBox dentro do AnchorPane com 10px de cada lado -->
+
+            <Label text="Nome:"/> 
+            <!-- Label para identificar o campo Nome -->
+            <TextField fx:id="txtNome"/> 
+            <!-- Campo de texto vinculado ao controller para digitar o nome do jogo -->
+
+            <Label text="Plataforma:"/> 
+            <!-- Label para identificar o campo Plataforma -->
+            <TextField fx:id="txtPlataforma"/> 
+            <!-- Campo de texto vinculado ao controller para digitar a plataforma -->
+
+            <Label text="Preço:"/> 
+            <!-- Label para identificar o campo Preço -->
+            <TextField fx:id="txtPreco"/> 
+            <!-- Campo de texto vinculado ao controller para digitar o preço -->
+
+            <HBox spacing="10"> 
+                <!-- HBox organiza os botões horizontalmente com espaçamento de 10px -->
+                <Button text="Salvar" onAction="#salvarJogo"/> 
+                <!-- Botão que chama o método salvarJogo() no controller -->
+                <Button text="Cancelar" onAction="#cancelar"/> 
+                <!-- Botão que chama o método cancelar() no controller -->
+            </HBox>
+        </VBox>
+    </children>
+</AnchorPane>
